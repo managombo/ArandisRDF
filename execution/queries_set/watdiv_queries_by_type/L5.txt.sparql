@@ -1,0 +1,139 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City45> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City227> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City45> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City106> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City7> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City39> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City73> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City162> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City159> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City32> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City48> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City232> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City212> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City171> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City45> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City146> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City212> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City177> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City106> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <sorg:jobTitle> ?v1 .
+	<wsdbm:City146> <gn:parentCountry> ?v3 .
+	?v0 <sorg:nationality> ?v3 .
+}

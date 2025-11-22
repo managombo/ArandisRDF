@@ -1,0 +1,4 @@
+ File "/home/user/these/codes/ArangoDB_test/watdiv/watdiv.10M/code/Phase5_edges_collections_creation/step11_arangodb_oneCollectPerPredicate_create_objects_edge_collect_and_insert_edge.py", line 168, in save_edges_to_arangodb
+    "_to": f"{object_to_id_dict[object1]}"
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: "junk's sicked butting Zapotec rub Canaan's commences redirecting emporium Hunt grandee sublimates interrupting unexceptionable serialization's swore Carina's"

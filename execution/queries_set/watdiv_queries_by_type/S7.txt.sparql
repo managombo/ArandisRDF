@@ -1,0 +1,139 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User303> <wsdbm:likes> ?v0 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User127> <wsdbm:likes> ?v0 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User618> <wsdbm:likes> ?v0 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User677> <wsdbm:likes> ?v0 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User618> <wsdbm:likes> ?v0 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User997> <wsdbm:likes> ?v0 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User764> <wsdbm:likes> ?v0 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User733> <wsdbm:likes> ?v0 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User385> <wsdbm:likes> ?v0 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User571> <wsdbm:likes> ?v0 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User571> <wsdbm:likes> ?v0 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User121> <wsdbm:likes> ?v0 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User127> <wsdbm:likes> ?v0 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User764> <wsdbm:likes> ?v0 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User146> <wsdbm:likes> ?v0 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User401> <wsdbm:likes> ?v0 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User444> <wsdbm:likes> ?v0 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User385> <wsdbm:likes> ?v0 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User571> <wsdbm:likes> ?v0 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <rdf:type> ?v1 .
+	?v0 <sorg:text> ?v2 .
+	<wsdbm:User401> <wsdbm:likes> ?v0 .
+}

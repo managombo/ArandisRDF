@@ -1,0 +1,259 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer7> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer8> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer9> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer4> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer9> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer8> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer1> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:serialNumber> ?v4 .
+	?v0 <gr:validFrom> ?v5 .
+	?v0 <gr:validThrough> ?v6 .
+	?v0 <sorg:eligibleQuantity> ?v7 .
+	?v0 <sorg:eligibleRegion> ?v8 .
+	?v0 <sorg:priceValidUntil> ?v9 .
+}

@@ -1,0 +1,199 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer10> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer4> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer4> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer2> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer8> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer3> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer11> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer3> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <gr:includes> ?v1 .
+	<wsdbm:Retailer5> <gr:offers> ?v0 .
+	?v0 <gr:price> ?v3 .
+	?v0 <gr:validThrough> ?v4 .
+	?v1 <og:title> ?v5 .
+	?v1 <rdf:type> ?v6 .
+}

@@ -1,0 +1,139 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre126> .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre124> .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre121> .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre138> .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre11> .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre90> .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre3> .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre126> .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre86> .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre3> .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre124> .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre11> .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre86> .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre22> .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre126> .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre46> .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre11> .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre138> .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre138> .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <mo:conductor> ?v1 .
+	?v0 <rdf:type> ?v2 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre90> .
+}

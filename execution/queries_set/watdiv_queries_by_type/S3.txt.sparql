@@ -1,0 +1,159 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory3> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory2> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory11> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory11> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory7> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory6> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory14> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory10> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory3> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory3> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory1> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory2> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory8> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory5> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory13> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory3> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory9> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory14> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory10> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <rdf:type> <wsdbm:ProductCategory10> .
+	?v0 <sorg:caption> ?v2 .
+	?v0 <wsdbm:hasGenre> ?v3 .
+	?v0 <sorg:publisher> ?v4 .
+}

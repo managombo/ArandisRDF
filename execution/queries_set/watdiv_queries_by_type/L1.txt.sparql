@@ -1,0 +1,139 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website8> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website40> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website43> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website47> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website18> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website47> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website19> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website21> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website40> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website33> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website20> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website21> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website20> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website21> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website38> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website19> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website21> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website47> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website18> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <wsdbm:subscribes> <wsdbm:Website34> .
+	?v2 <sorg:caption> ?v3 .
+	?v0 <wsdbm:likes> ?v2 .
+}

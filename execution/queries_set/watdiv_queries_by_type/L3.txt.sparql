@@ -1,0 +1,119 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website8> .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website11> .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website33> .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website4> .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website43> .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website21> .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website40> .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website19> .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website31> .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website49> .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website21> .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website47> .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website23> .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website49> .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website20> .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website47> .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website47> .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website31> .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website31> .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <wsdbm:likes> ?v1 .
+	?v0 <wsdbm:subscribes> <wsdbm:Website18> .
+}

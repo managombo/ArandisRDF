@@ -1,0 +1,5 @@
+python3 "watdiv/watdiv.10M/code/Phase2_aggregate_and_load_rdf_into_rdf_doc/step3_arangodb_watdiv_insert_object_documents_otherformat_with_standard_namespace_indexed.py" : 00h 06m 05s 895ms (365.895658377s)
+python3 "watdiv/watdiv.10M/code/Phase2_aggregate_and_load_rdf_into_rdf_doc/step4_arangodb_watdiv_insert_documents_otherformat_with_standard_namespace_indexed.py" : 00h 06m 21s 447ms (381.447479351s)
+python3 "watdiv/watdiv.10M/code/Phase3_index_rdf_doc/step5_arangodb_index_all_predicate_attributes.py" : 00h 00m 24s 726ms (24.726581060s)
+python3 "watdiv/watdiv.10M/code/Phase3_index_rdf_doc/step6_arangodb_object_index_all_predicate_attributes.py" : 00h 00m 18s 892ms (18.892284228s)
+python3 "watdiv/watdiv.10M/code/Phase4_generate_and_index_predicates_subsets/step7_arangodb_oneCollectPerPredicate_create_setFilters_collection_and_setFilter_attribut.py" : 00h 47m 30s 261ms (2850.261405926s)

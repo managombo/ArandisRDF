@@ -1,0 +1,239 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre24> .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre96> .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre125> .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre117> .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre90> .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre61> .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre68> .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre59> .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre137> .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre90> .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre96> .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre24> .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre51> .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre44> .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre141> .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre59> .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre44> .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre12> .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre59> .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v0 <og:title> ?v2 .
+	?v0 <rdf:type> ?v3 .
+	?v0 <sorg:caption> ?v4 .
+	?v0 <sorg:description> ?v5 .
+	?v1 <sorg:url> ?v6 .
+	?v1 <wsdbm:hits> ?v7 .
+	?v0 <wsdbm:hasGenre> <wsdbm:SubGenre44> .
+}

@@ -1,0 +1,4 @@
+python3 "watdiv/watdiv.10M/code/Phase5_edges_collections_creation/step11_arangodb_oneCollectPerPredicate_create_objects_edge_collect_and_insert_edge.py" : 00h 00m 11s 973ms (11.973985442s)
+python3 "watdiv/watdiv.10M/code/Phase6_calculate_statistics/step12_arangodb_oneCollectPerPredicate_calculate_and_save_number_occurence_per_attributs_set.py" : 00h 32m 14s 428ms (1934.428087757s)
+python3 "watdiv/watdiv.10M/code/Phase6_calculate_statistics/step13_arangodb_oneCollectPerPredicate_object_calculate_and_save_number_occurence_per_attributs_set.py" : 00h 01m 37s 477ms (97.477735181s)
+python3 "watdiv/watdiv.10M/code/Phase6_calculate_statistics/step14_arangodb_oneCollectPerPredicate_calculate_subject_and_object_attributs_elements_count_per_attribut.py" : 00h 01m 00s 954ms (60.954339732s)

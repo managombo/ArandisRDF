@@ -1,0 +1,259 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic41> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic166> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic166> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic236> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic75> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic201> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic244> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic105> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic236> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic55> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic243> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic237> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic75> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic156> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic171> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic215> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic93> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic117> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic88> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <foaf:homepage> ?v1 .
+	?v2 <gr:includes> ?v0 .
+	?v0 <og:tag> <wsdbm:Topic171> .
+	?v0 <sorg:description> ?v4 .
+	?v0 <sorg:contentSize> ?v8 .
+	?v1 <sorg:url> ?v5 .
+	?v1 <wsdbm:hits> ?v6 .
+	?v1 <sorg:language> <wsdbm:Language0> .
+	?v7 <wsdbm:likes> ?v0 .
+}

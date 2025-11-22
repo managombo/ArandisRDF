@@ -1,0 +1,159 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country5> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country3> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country18> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country18> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country11> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country9> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country23> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country17> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country5> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country5> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country2> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country4> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country14> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country8> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country22> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country5> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country15> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country23> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country17> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <dc:Location> ?v1 .
+	?v0 <sorg:nationality> <wsdbm:Country17> .
+	?v0 <wsdbm:gender> ?v3 .
+	?v0 <rdf:type> <wsdbm:Role2> .
+}

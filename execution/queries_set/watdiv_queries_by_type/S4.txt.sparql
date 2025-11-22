@@ -1,0 +1,159 @@
+# Query 1
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup8> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 2
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup0> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 3
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup8> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 4
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup0> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 5
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup8> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 6
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup3> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 7
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup3> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 8
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup2> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 9
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup1> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 10
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup6> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 11
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup6> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 12
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup1> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 13
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup7> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 14
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup6> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 15
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup8> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 16
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup4> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 17
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup8> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 18
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup5> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 19
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup2> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}
+
+# Query 20
+SELECT * WHERE {
+	?v0 <foaf:age> <wsdbm:AgeGroup6> .
+	?v0 <foaf:familyName> ?v2 .
+	?v3 <mo:artist> ?v0 .
+	?v0 <sorg:nationality> <wsdbm:Country1> .
+}

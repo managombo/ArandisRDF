@@ -1,0 +1,139 @@
+# Query 1
+SELECT * WHERE {
+	<wsdbm:City39> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 2
+SELECT * WHERE {
+	<wsdbm:City193> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 3
+SELECT * WHERE {
+	<wsdbm:City206> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 4
+SELECT * WHERE {
+	<wsdbm:City227> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 5
+SELECT * WHERE {
+	<wsdbm:City84> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 6
+SELECT * WHERE {
+	<wsdbm:City227> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 7
+SELECT * WHERE {
+	<wsdbm:City90> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 8
+SELECT * WHERE {
+	<wsdbm:City102> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 9
+SELECT * WHERE {
+	<wsdbm:City193> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 10
+SELECT * WHERE {
+	<wsdbm:City159> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 11
+SELECT * WHERE {
+	<wsdbm:City97> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 12
+SELECT * WHERE {
+	<wsdbm:City102> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 13
+SELECT * WHERE {
+	<wsdbm:City97> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 14
+SELECT * WHERE {
+	<wsdbm:City101> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 15
+SELECT * WHERE {
+	<wsdbm:City183> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 16
+SELECT * WHERE {
+	<wsdbm:City90> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 17
+SELECT * WHERE {
+	<wsdbm:City102> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 18
+SELECT * WHERE {
+	<wsdbm:City227> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 19
+SELECT * WHERE {
+	<wsdbm:City84> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
+
+# Query 20
+SELECT * WHERE {
+	<wsdbm:City164> <gn:parentCountry> ?v1 .
+	?v2 <wsdbm:likes> <wsdbm:Product0> .
+	?v2 <sorg:nationality> ?v1 .
+}
